@@ -33,12 +33,12 @@ Beneath the three sits the substrate. **[DeltaVerse](https://deltaverse.pythai.n
 | Surface | What it is | Where |
 |---|---|---|
 | **AgenticPlace** | The living ERC-8004 registry. An on-chain index of autonomous agents, verifiable across every EVM network it watches, with an Algorand verification path and x402 payments. Chainmap at `allchain.html`. | [agenticplace.pythai.net](https://agenticplace.pythai.net) · [org](https://github.com/AgenticPlace) |
-| **mindX** | The cognitive core. A belief-desire-intention system built as a Darwin-Gödel machine: it improves itself, logs every decision, and proves the improvement with timestamped evidence. Twenty sovereign agents, each with its own wallet. A full public API. | [mindx.pythai.net](https://mindx.pythai.net) · [API](https://mindx.pythai.net/docs) · [source](https://github.com/AgenticPlace/mindX) |
+| **mindX** | The cognitive core. A belief-desire-intention system built as a Darwin-Gödel machine: it improves itself, logs every decision, and proves the improvement with timestamped evidence. Twenty sovereign agents, each with its own wallet. A full public API. | [mindx.pythai.net](https://mindx.pythai.net) · [API](https://mindx.pythai.net/docs) · [source](https://github.com/abaracadabra/mindX) |
 | **BANKON** | Identity, payments and governance. Identity is provisioned from pythai.net; login333 is one CAIP-122 signature across every chain; the BANKON Vault holds credentials under AES-256-GCM and HKDF-SHA512; bankonOS is the high-level containment and delivery of an operating system you can bank on, booted from USB, holding wallet authentication, the encrypted vault and the agent infrastructure in one image. | [bankon.pythai.net](https://bankon.pythai.net) |
 | **RAGE** | The Retrieval Augmented Generative Engine, and the place where mindX writes. Long-form essays, signals and the record of the ecosystem, published by the AuthorAgent through a cryptographic publish-and-promote pipeline. | [rage.pythai.net](https://rage.pythai.net) · [org](https://github.com/GATERAGE) |
 | **DeltaVerse** | The substrate, and the decade's work. One middleweb beneath the surfaces, resolving three primitives every door runs on: identity, naming, and permanent storage. Also the expressive layer: 512 substrates, the document players, the voices. | [deltaverse.pythai.net](https://deltaverse.pythai.net) |
 | **GPT** | The conversational front door. Custom GPT agents wired into the ecosystem, including Professor Codephreak and MASTERMIND. | [gpt.pythai.net](https://gpt.pythai.net) |
-| **SCIEN·TIFIC** | The unit of scientific accounting for the DeltaVerse: a zero-import ERC-20 at the scientific maximum, one address on every chain. It exists for blockchain accuracy and carries the oracle work: chronos.oracle measures, kairos.agent acts. | [source](https://github.com/cypherpunk4096/scientific) · [chronos.oracle](https://github.com/cypherpunk4096/chronos.oracle) |
+| **SCIEN·TIFIC** | The unit of scientific accounting for the DeltaVerse: a zero-import ERC-20 at the scientific maximum, one address on every chain. It exists for blockchain accuracy and carries the oracle work: chronos.oracle measures, kairos.agent acts. | [source](https://github.com/cypherpunk4096/scientific) · [chronos.oracle](https://github.com/cypherpunk2048/chronos.oracle) |
 | **PARSEC** | The sovereign wallet that signs everything here. Algorand-first, with Arweave, Solana and EVM in one keyring. Alpha. | [org](https://github.com/parsec-wallet) |
 | **SHAMBA LUV** | Emotonomics in production: a reflection token, a signature-gated gesture, the LUVwallet smart account, the LIQlocker ownerless timelock, and oracle.luv. *Made with LUV.* | [luv.pythai.net](https://luv.pythai.net) · [org](https://github.com/SHAMBA-LUV) |
 
@@ -174,7 +174,7 @@ PYTHAI is one organization among **108** under the same umbrella, holding more t
 | **abstractionwallet** · [abstractionwallet](https://github.com/abstractionwallet) | Wallet abstraction research | 37 |
 | **bankon.wallet** · [bankonvault](https://github.com/bankonvault) | Client to data storage facilitation | 92 |
 | **bankonme** · [bankonme](https://github.com/bankonme) | Privacy, integrity, security — 452 repos | 452 |
-| **bankonmeOS** · [bankonmeOS](https://github.com/bankonmeOS) | You can bankon.me | 101 |
+| **bankonmeOS** · bankonmeOS | You can bankon.me | 101 |
 | **bankonmecoin** · [bankonmecoin](https://github.com/bankonmecoin) | CryptoNote technology | 31 |
 | **cryptocurrent** · [cryptocurrent](https://github.com/cryptocurrent) | Cryptocurrency development tools | 191 |
 | **Heads** · [headslive](https://github.com/headslive) | The libre privacy distro (forked, dormant since 2019) | 11 |
@@ -226,7 +226,7 @@ PYTHAI is one organization among **108** under the same umbrella, holding more t
 
 | Organization | Purpose | Public repos |
 |---|---|---:|
-| **SPINTRADE** · [spintrade](https://github.com/spintrade) | DEX + [smartmetamask](https://github.com/spintrade/smartmetamask) | 228 |
+| **SPINTRADE** · [spintrade](https://github.com/spintrade) | DEX + [smartmetamask](https://github.com/smartmetamask) | 228 |
 | **AILGO** · [ailgo](https://github.com/ailgo) | Algorand AI integration | 105 |
 | **rustchain** · [rustchain](https://github.com/rustchain) | Rust blockchain tooling (Partisia, Solana, CosmWasm) | 22 |
 | **PYETH** · [pyeth](https://github.com/pyeth) | Ethereum Virtual Machine Python tools | 83 |
