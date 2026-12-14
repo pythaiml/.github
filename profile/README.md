@@ -143,7 +143,6 @@ PYTHAI is one organization among **108** under the same umbrella, holding more t
 | **modusAGI** · [modusAGI](https://github.com/modusAGI) | Modular AGI | 2 |
 | **newagi** · [newagi](https://github.com/newagi) | Neural enhanced wisdom AGI | 2 |
 | **polyglotAGI** · [polyglotAGI](https://github.com/polyglotAGI) | Multi-model multi-modal AGI | 3 |
-| **S.M.A.I.R.T** · [S-M-A-I-R-T](https://github.com/S-M-A-I-R-T) | Solidity Machine Augmented Intelligence | 23 |
 | **trainAIr** · [trainair](https://github.com/trainair) | The model trainer | 11 |
 | **aiterm** · [aiterm](https://github.com/aiterm) | Augmented intelligence terminal | 36 |
 | **AUTONOMOS** · [autonomos-agent](https://github.com/autonomos-agent) | Automatic operating system | 31 |
